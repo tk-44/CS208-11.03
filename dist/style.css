@@ -1,6 +1,13 @@
-h1{
-  border-color: #d3e644;
-  border-style: dashed;
+ol li{
+  position: relative;
+  padding-right: 20px;
+}
+
+span {
+  position: absolute;
+  right: 1000px;
+  font-weight: light;
+  cursor: pointer;
 }
 
 table {
